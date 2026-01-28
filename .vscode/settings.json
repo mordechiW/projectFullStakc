@@ -1,0 +1,28 @@
+{
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "password": "mrw",
+            "username": "postgres",
+            "name": "MyPostgres",
+            "group": "postgres",
+            "database": "postgres"
+        },
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5433,
+            "askForPassword": true,
+            "driver": "PostgreSQL",
+            "name": "4minim",
+            "group": "postgres",
+            "database": "postgres",
+            "username": "postgres"
+        }
+    ]
+}
